@@ -19,7 +19,7 @@ Battleship is a simple strategy game that requires 2 players to guess the locati
 **Audio Style**: The audio style will contain some background music along with sound effects, such as explosions and water splashes, for each player's actions.
 
 # Game screens
-Show the basic screens of the game and how a player can get between each
+https://user-images.githubusercontent.com/24734828/78039026-24f1a800-73a0-11ea-9cf9-20157f55349b.jpg
 
 # User Interface
 For any of the screens you have noted, describe the details
