@@ -28,6 +28,16 @@ For any of the screens you have noted, describe the details
 Describe the mechanics or rules of the game.
 
 # Assets 
-List what assets are needed.
+### Sound effects:
+1. Explosion: [https://www.youtube.com/watch?v=Ruwoj_qzCLA](https://www.youtube.com/watch?v=Ruwoj_qzCLA)
+2. Gun turning: [https://www.pond5.com/sound-effect/67023102/boats-marine-battle-battleship-turret-motor-turn-4-5-gun-tur.html](https://www.pond5.com/sound-effect/67023102/boats-marine-battle-battleship-turret-motor-turn-4-5-gun-tur.html)
+3. Battle: [https://www.pond5.com/sound-effect/67023081/boats-marine-battle-battleship-knob-int-turret-5-stuttery-qu.html](https://www.pond5.com/sound-effect/67023081/boats-marine-battle-battleship-knob-int-turret-5-stuttery-qu.html)
+### Images:
+1. Five different types of ship, horizontal and vertical.
+2. Explosion on ships.
+3. Water splashes on ships.
+4. Ships fires.
+5. Seawater.
+6. Game screen grid.
 
 
