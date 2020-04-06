@@ -22,7 +22,47 @@ Battleship is a simple strategy game that requires 2 players to guess the locati
 [[DP1Passtask3(1).jpg]]
 
 # User Interface
-For any of the screens you have noted, describe the details
+## Loading Screen
+![loading](https://github.com/ECLegend10/Battleship/img/splash.PNG)
+The loading screen will be shown when the player entered the game. The logo of the game will be shown and start button would appear when the loading is complete. Clicking the start button would redirect the player to Main Menu. 
+
+## Main Menu
+![main](https://github.com/ECLegend10/Battleship/img/startscreen.PNG)
+When the player enters the Main Menu, the title of the game will be shown with some battleships in the background. At the same time, loud music would be played to hype the player up. There are some options in Main Menu such as “Play”, “Credits”, “Full Screen” and “Volume” buttons to let the player have freedom on choosing the option.
+
+## Game Mode
+![image1](https://github.com/ECLegend10/Battleship/img/gamemode.PNG)
+The mode available in the game would be displayed in this screen. The player could choose the game mode by clicking the button of that game mode. The label of each game mode is also provided to ease the player.
+
+## Game Board Setup
+![image2](https://github.com/ECLegend10/Battleship/img/placeship.PNG)
+The players could place their battleships in the 14 x 14 grid. There are totally 6 ships, each with different sizes, and each ship could be placed either vertically or horizontally. When the player is placing the battleships, there are “Shuffle”, “Delete”, “Rotate” buttons available to ease the player on the placement of the battleships. When all battleships are placed, “Play” button would appear to let the player start the game.
+![image3](https://github.com/ECLegend10/Battleship/img/placeship2.PNG)
+
+## Game Screen
+![image4](https://github.com/ECLegend10/Battleship/img/playscreen1.PNG)
+There are two interfaces when the game is played. At first, a 14 x 14 grid with alphabets as labels at the left of the grid and numbers the indicate the columns of the grid are shown to the player. The player can click on any square in the grid if the square did not been clicked yet. 
+
+![image5](https://github.com/ECLegend10/Battleship/img/playscreen3.PNG)
+When the player clicked one of the squares, another interface would appear where two 14 x 14 grids can be seen on a background image of sea, where the grid that did not show any battleship is the enemy’s grid while the player’s fleet appeared on another grid. An animation would be played where a rocket would be sent to the selection location. If the rocket hits a part of one of the battleships, the part of the wrecked ship will be shown on that square, otherwise the square will turn light blue to indicate miss.
+
+![image6](https://github.com/ECLegend10/Battleship/img/playscreen2.PNG)
+In the attack screen, the square that has a red cross indicates a hit while the green squares mean the player missed.
+
+![image7](https://github.com/ECLegend10/Battleship/img/playscreen4.PNG)
+If the player successfully hit all the parts of one of the opponent’s battleship, the sunk ship will be shown in the animation screen. The game will end when one of the player’s ships are all hit. When the game ends, result screen will be prompted.
+
+On the other hand, intense music will be played throughout the game play and explosion sound would be played when the parts of the battleships got hit.
+
+## Result Screen
+![image8](https://github.com/ECLegend10/Battleship/img/win.PNG)
+At the end of each game, a result window will be prompted to show whether the player won or lose. Besides that, the player could also view their score in the result.
+
+## Credits Page
+![image9]https://github.com/ECLegend10/Battleship/img/credit.PNG)
+An introduction on the developers of this game is shown. Besides that, there is a “X” button to let the player go back to the Main Menu.
+
+(Sources: https://www.battleshiponline.org/)
 
 # Gameplay
 ### Mechanics and Rules:
