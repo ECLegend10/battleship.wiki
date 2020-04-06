@@ -68,7 +68,7 @@ On the other hand, intense music will be played throughout the game play and exp
 
 At the end of each game, a result window will be prompted to show whether the player won or lose. Besides that, the player could also view their score in the result.
 
-## Credits Page
+## Credits Screen
 ![image9](https://github.com/ECLegend10/Battleship/blob/master/img/credit.PNG)
 
 An introduction to the developers of this game is shown. Besides that, there is an “X” button to let the player go back to the Main Menu.
